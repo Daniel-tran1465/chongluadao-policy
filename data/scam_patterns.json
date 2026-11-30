@@ -1,5 +1,5 @@
 {
-  "data_version": 50,
+  "data_version": 53,
   "schema_version": "1.4",
   "categories": [
     {
@@ -105,7 +105,11 @@
         "vé số online trúng thưởng",
         "bốc thăm ngẫu nhiên số điện thoại",
         "bốc thăm số điện thoại",
-        "tạm ứng trước để nhận thưởng"
+        "tạm ứng trước để nhận thưởng",
+        "live mổ trai lấy ngọc",
+        "chốt con trai mổ",
+        "mổ trúng ngọc quý",
+        "phí kiểm định ngọc"
       ],
       "advice": "Chương trình thật không thu phí để trao thưởng. Không bấm link lạ và không cung cấp thông tin cá nhân."
     },
@@ -300,7 +304,10 @@
         "vui lòng chuyển lại số tiền",
         "khoản vay tín chấp",
         "liên hệ để hoàn trả khoản vay",
-        "đây là khoản vay bạn đã đăng ký"
+        "đây là khoản vay bạn đã đăng ký",
+        "bị khoá do chưa liên kết",
+        "hoàn trả giúp vào số tài khoản khác",
+        "hoàn trả vào tài khoản khác"
       ],
       "advice": "Không chuyển lại tiền theo yêu cầu của người lạ. Liên hệ chính ngân hàng của bạn để được hướng dẫn xử lý khoản chuyển nhầm."
     },
@@ -642,7 +649,10 @@
         "chuyển khoản trước mình gửi link drive",
         "cam kết khỏi bệnh",
         "chữa khỏi dứt điểm",
-        "tiền thuốc đặc trị đợt"
+        "tiền thuốc đặc trị đợt",
+        "pháo hoa nội bộ",
+        "nguồn pháo hoa nội bộ",
+        "pháo hoa hàng nội bộ"
       ],
       "advice": "Tin này giống một thủ đoạn báo chí vừa cảnh báo. Đừng vội làm theo: không bấm link, không chuyển tiền, không đọc mã OTP; tự gọi số chính thức của nơi được nhắc tới để hỏi lại, và hỏi người thân trước khi quyết định."
     }
