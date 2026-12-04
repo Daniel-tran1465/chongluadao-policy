@@ -1,5 +1,5 @@
 {
-  "data_version": 53,
+  "data_version": 54,
   "schema_version": "1.4",
   "categories": [
     {
@@ -182,7 +182,10 @@
         "đơn hàng đi hàn",
         "không cần thi tiếng",
         "phí đặt cọc hồ sơ",
-        "nộp trước phí làm hồ sơ"
+        "nộp trước phí làm hồ sơ",
+        "nhập giống là có lãi",
+        "cam kết bao tiêu toàn bộ",
+        "ký hợp đồng bao tiêu đầu ra"
       ],
       "advice": "Cam kết lãi cao hoặc việc nhẹ lương cao thường là bẫy. Tuyệt đối không nạp tiền để nhận nhiệm vụ dưới bất kỳ hình thức nào."
     },
