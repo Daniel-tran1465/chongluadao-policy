@@ -1,5 +1,5 @@
 {
-  "data_version": 54,
+  "data_version": 55,
   "schema_version": "1.4",
   "categories": [
     {
@@ -185,7 +185,10 @@
         "nộp trước phí làm hồ sơ",
         "nhập giống là có lãi",
         "cam kết bao tiêu toàn bộ",
-        "ký hợp đồng bao tiêu đầu ra"
+        "ký hợp đồng bao tiêu đầu ra",
+        "đóng tiền mua giống",
+        "cam kết bao tiêu đầu ra",
+        "ký hợp đồng thu mua lại giá cao"
       ],
       "advice": "Cam kết lãi cao hoặc việc nhẹ lương cao thường là bẫy. Tuyệt đối không nạp tiền để nhận nhiệm vụ dưới bất kỳ hình thức nào."
     },
