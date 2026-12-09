@@ -1,5 +1,5 @@
 {
-  "data_version": 55,
+  "data_version": 56,
   "schema_version": "1.4",
   "categories": [
     {
@@ -280,7 +280,10 @@
         "anh nạp thử 5 triệu",
         "nạp tiền kích hoạt lượt quay",
         "để kích hoạt lượt quay",
-        "tham gia vòng quay may mắn để kết nối"
+        "tham gia vòng quay may mắn để kết nối",
+        "giúp em mua một đơn hàng",
+        "để em đạt doanh số",
+        "mới rút được tiền về"
       ],
       "advice": "Người chưa từng gặp mặt mà nhờ đóng phí nhận quà là dấu hiệu lừa đảo. Không chuyển tiền cho người quen qua mạng."
     },
