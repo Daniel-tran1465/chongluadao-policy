@@ -1,5 +1,5 @@
 {
-  "data_version": 56,
+  "data_version": 58,
   "schema_version": "1.4",
   "categories": [
     {
@@ -283,7 +283,10 @@
         "tham gia vòng quay may mắn để kết nối",
         "giúp em mua một đơn hàng",
         "để em đạt doanh số",
-        "mới rút được tiền về"
+        "mới rút được tiền về",
+        "chuyển phí bảo lãnh để anh",
+        "phí làm thủ tục nhập cảnh",
+        "muốn gặp anh thì phải chuyển"
       ],
       "advice": "Người chưa từng gặp mặt mà nhờ đóng phí nhận quà là dấu hiệu lừa đảo. Không chuyển tiền cho người quen qua mạng."
     },
@@ -435,7 +438,10 @@
         "lệnh hoàn tiền",
         "chuyển cọc trước 500k",
         "đại lý vé đại nhạc hội",
-        "chuyển khoản trước giữ vé"
+        "chuyển khoản trước giữ vé",
+        "bấm link để nhận mã giảm giá",
+        "cài ứng dụng theo link để nhận voucher",
+        "tặng mã giảm giá 500k"
       ],
       "advice": "Sàn thương mại không yêu cầu bạn chuyển tiền hay đọc mã OTP để được hoàn tiền. Hãy kiểm tra đơn trong app chính thức của sàn."
     },
