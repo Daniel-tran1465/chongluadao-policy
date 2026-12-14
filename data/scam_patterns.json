@@ -1,5 +1,5 @@
 {
-  "data_version": 58,
+  "data_version": 60,
   "schema_version": "1.4",
   "categories": [
     {
@@ -188,7 +188,10 @@
         "ký hợp đồng bao tiêu đầu ra",
         "đóng tiền mua giống",
         "cam kết bao tiêu đầu ra",
-        "ký hợp đồng thu mua lại giá cao"
+        "ký hợp đồng thu mua lại giá cao",
+        "thương lái cần gom giá gấp ba",
+        "mua thêm con giống bán lại là lãi",
+        "đặt cọc con giống trại bao tiêu"
       ],
       "advice": "Cam kết lãi cao hoặc việc nhẹ lương cao thường là bẫy. Tuyệt đối không nạp tiền để nhận nhiệm vụ dưới bất kỳ hình thức nào."
     },
@@ -667,7 +670,10 @@
         "tiền thuốc đặc trị đợt",
         "pháo hoa nội bộ",
         "nguồn pháo hoa nội bộ",
-        "pháo hoa hàng nội bộ"
+        "pháo hoa hàng nội bộ",
+        "công ty dược mời tham quan miễn phí",
+        "mua liệu trình hôm nay được hoàn tiền",
+        "tham quan nhà máy dược nhận quà miễn phí"
       ],
       "advice": "Tin này giống một thủ đoạn báo chí vừa cảnh báo. Đừng vội làm theo: không bấm link, không chuyển tiền, không đọc mã OTP; tự gọi số chính thức của nơi được nhắc tới để hỏi lại, và hỏi người thân trước khi quyết định."
     }
