@@ -1,5 +1,5 @@
 {
-  "data_version": 60,
+  "data_version": 61,
   "schema_version": "1.4",
   "categories": [
     {
@@ -673,7 +673,12 @@
         "pháo hoa hàng nội bộ",
         "công ty dược mời tham quan miễn phí",
         "mua liệu trình hôm nay được hoàn tiền",
-        "tham quan nhà máy dược nhận quà miễn phí"
+        "tham quan nhà máy dược nhận quà miễn phí",
+        "làm bùa yêu kéo người yêu",
+        "bị người ta yểm bùa",
+        "chuyển tiền lễ để thầy",
+        "nộp thêm tiền làm lễ",
+        "làm lễ giải bùa"
       ],
       "advice": "Tin này giống một thủ đoạn báo chí vừa cảnh báo. Đừng vội làm theo: không bấm link, không chuyển tiền, không đọc mã OTP; tự gọi số chính thức của nơi được nhắc tới để hỏi lại, và hỏi người thân trước khi quyết định."
     }
