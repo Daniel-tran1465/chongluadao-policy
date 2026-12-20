@@ -1,5 +1,5 @@
 {
-  "data_version": 61,
+  "data_version": 63,
   "schema_version": "1.4",
   "categories": [
     {
@@ -191,7 +191,9 @@
         "ký hợp đồng thu mua lại giá cao",
         "thương lái cần gom giá gấp ba",
         "mua thêm con giống bán lại là lãi",
-        "đặt cọc con giống trại bao tiêu"
+        "đặt cọc con giống trại bao tiêu",
+        "góp vốn vào quỹ đầu tư của thầy",
+        "cam kết lợi nhuận 30% mỗi tháng"
       ],
       "advice": "Cam kết lãi cao hoặc việc nhẹ lương cao thường là bẫy. Tuyệt đối không nạp tiền để nhận nhiệm vụ dưới bất kỳ hình thức nào."
     },
@@ -247,7 +249,8 @@
         "chuyển khoản trước khi giao",
         "phí ship phát sinh",
         "đơn hàng bị lỗi cần hoàn tiền",
-        "quét mã để nhận hàng"
+        "quét mã để nhận hàng",
+        "nhập tài khoản ngân hàng để nhận lại tiền"
       ],
       "advice": "Kiểm tra lại đơn hàng trong app của sàn mua sắm. Không chuyển khoản trước cho người lạ và không quét mã QR họ gửi."
     },
