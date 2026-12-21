@@ -1,5 +1,5 @@
 {
-  "data_version": 63,
+  "data_version": 64,
   "schema_version": "1.4",
   "categories": [
     {
@@ -250,7 +250,10 @@
         "phí ship phát sinh",
         "đơn hàng bị lỗi cần hoàn tiền",
         "quét mã để nhận hàng",
-        "nhập tài khoản ngân hàng để nhận lại tiền"
+        "nhập tài khoản ngân hàng để nhận lại tiền",
+        "chuyển trước tiền cod",
+        "nhập thông tin ngân hàng để shop hoàn tiền",
+        "hoàn tiền phí ship"
       ],
       "advice": "Kiểm tra lại đơn hàng trong app của sàn mua sắm. Không chuyển khoản trước cho người lạ và không quét mã QR họ gửi."
     },
