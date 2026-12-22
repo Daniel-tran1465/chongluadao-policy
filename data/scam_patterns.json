@@ -1,5 +1,5 @@
 {
-  "data_version": 64,
+  "data_version": 66,
   "schema_version": "1.4",
   "categories": [
     {
@@ -193,7 +193,8 @@
         "mua thêm con giống bán lại là lãi",
         "đặt cọc con giống trại bao tiêu",
         "góp vốn vào quỹ đầu tư của thầy",
-        "cam kết lợi nhuận 30% mỗi tháng"
+        "cam kết lợi nhuận 30% mỗi tháng",
+        "góp vốn đáo hạn thẻ"
       ],
       "advice": "Cam kết lãi cao hoặc việc nhẹ lương cao thường là bẫy. Tuyệt đối không nạp tiền để nhận nhiệm vụ dưới bất kỳ hình thức nào."
     },
@@ -684,7 +685,10 @@
         "bị người ta yểm bùa",
         "chuyển tiền lễ để thầy",
         "nộp thêm tiền làm lễ",
-        "làm lễ giải bùa"
+        "làm lễ giải bùa",
+        "cọc trước rồi mới xem phòng",
+        "chưa dẫn xem được em cọc",
+        "chuyển cọc trước mới dẫn xem"
       ],
       "advice": "Tin này giống một thủ đoạn báo chí vừa cảnh báo. Đừng vội làm theo: không bấm link, không chuyển tiền, không đọc mã OTP; tự gọi số chính thức của nơi được nhắc tới để hỏi lại, và hỏi người thân trước khi quyết định."
     }
