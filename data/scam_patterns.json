@@ -1,5 +1,5 @@
 {
-  "data_version": 66,
+  "data_version": 68,
   "schema_version": "1.4",
   "categories": [
     {
@@ -194,7 +194,10 @@
         "đặt cọc con giống trại bao tiêu",
         "góp vốn vào quỹ đầu tư của thầy",
         "cam kết lợi nhuận 30% mỗi tháng",
-        "góp vốn đáo hạn thẻ"
+        "góp vốn đáo hạn thẻ",
+        "vào nhóm telegram để phỏng vấn",
+        "xin số tài khoản rồi làm tiếp nhiệm vụ",
+        "làm tiếp nhiệm vụ đánh giá năng lực"
       ],
       "advice": "Cam kết lãi cao hoặc việc nhẹ lương cao thường là bẫy. Tuyệt đối không nạp tiền để nhận nhiệm vụ dưới bất kỳ hình thức nào."
     },
@@ -688,7 +691,11 @@
         "làm lễ giải bùa",
         "cọc trước rồi mới xem phòng",
         "chưa dẫn xem được em cọc",
-        "chuyển cọc trước mới dẫn xem"
+        "chuyển cọc trước mới dẫn xem",
+        "chuyển usdt trước em bàn giao",
+        "bán tài khoản quảng cáo facebook ngưỡng",
+        "tài khoản quảng cáo facebook còn ngưỡng",
+        "chuyển thêm usdt để em mở"
       ],
       "advice": "Tin này giống một thủ đoạn báo chí vừa cảnh báo. Đừng vội làm theo: không bấm link, không chuyển tiền, không đọc mã OTP; tự gọi số chính thức của nơi được nhắc tới để hỏi lại, và hỏi người thân trước khi quyết định."
     }
