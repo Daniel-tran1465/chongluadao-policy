@@ -1,5 +1,5 @@
 {
-  "data_version": 68,
+  "data_version": 69,
   "schema_version": "1.4",
   "categories": [
     {
@@ -109,7 +109,10 @@
         "live mổ trai lấy ngọc",
         "chốt con trai mổ",
         "mổ trúng ngọc quý",
-        "phí kiểm định ngọc"
+        "phí kiểm định ngọc",
+        "tặng suất du lịch miễn phí",
+        "hội thảo sức khỏe tri ân",
+        "cuối chuyến đi công ty hoàn tiền"
       ],
       "advice": "Chương trình thật không thu phí để trao thưởng. Không bấm link lạ và không cung cấp thông tin cá nhân."
     },
