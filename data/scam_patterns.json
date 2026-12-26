@@ -1,5 +1,5 @@
 {
-  "data_version": 69,
+  "data_version": 71,
   "schema_version": "1.4",
   "categories": [
     {
@@ -200,7 +200,9 @@
         "góp vốn đáo hạn thẻ",
         "vào nhóm telegram để phỏng vấn",
         "xin số tài khoản rồi làm tiếp nhiệm vụ",
-        "làm tiếp nhiệm vụ đánh giá năng lực"
+        "làm tiếp nhiệm vụ đánh giá năng lực",
+        "triệu mỗi tháng chia lời",
+        "trúng thầu là chia lợi nhuận"
       ],
       "advice": "Cam kết lãi cao hoặc việc nhẹ lương cao thường là bẫy. Tuyệt đối không nạp tiền để nhận nhiệm vụ dưới bất kỳ hình thức nào."
     },
@@ -578,7 +580,10 @@
         "chuyển cọc trước 50%",
         "muốn chắc suất thì chuyển",
         "phí ưu tiên hồ sơ nhà ở xã hội",
-        "đưa hồ sơ lên đầu danh sách"
+        "đưa hồ sơ lên đầu danh sách",
+        "suất nội bộ dự án nhà ở",
+        "lo được suất ngoại giao",
+        "đóng tiền chênh là chắc chắn"
       ],
       "advice": "Không có “suất ngoại giao” nhà ở xã hội. Người nhận “giữ chỗ”, thu “tiền chênh” hay “phí đối ngoại” thường chiếm đoạt tiền rồi cắt liên lạc. Hãy nộp hồ sơ trực tiếp cho chủ đầu tư, kiểm tra pháp lý dự án và đừng đưa tiền cho người môi giới hứa “bao đậu”."
     },
