@@ -1,5 +1,5 @@
 {
-  "data_version": 71,
+  "data_version": 72,
   "schema_version": "1.4",
   "categories": [
     {
@@ -202,7 +202,11 @@
         "xin số tài khoản rồi làm tiếp nhiệm vụ",
         "làm tiếp nhiệm vụ đánh giá năng lực",
         "triệu mỗi tháng chia lời",
-        "trúng thầu là chia lợi nhuận"
+        "trúng thầu là chia lợi nhuận",
+        "mở gói góp vốn",
+        "góp vốn nhận lãi cố định",
+        "cam kết mua lại cổ phần",
+        "góp vốn cam kết lãi"
       ],
       "advice": "Cam kết lãi cao hoặc việc nhẹ lương cao thường là bẫy. Tuyệt đối không nạp tiền để nhận nhiệm vụ dưới bất kỳ hình thức nào."
     },
