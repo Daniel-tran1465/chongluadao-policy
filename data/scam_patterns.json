@@ -1,5 +1,5 @@
 {
-  "data_version": 72,
+  "data_version": 73,
   "schema_version": "1.4",
   "categories": [
     {
@@ -707,7 +707,10 @@
         "chuyển usdt trước em bàn giao",
         "bán tài khoản quảng cáo facebook ngưỡng",
         "tài khoản quảng cáo facebook còn ngưỡng",
-        "chuyển thêm usdt để em mở"
+        "chuyển thêm usdt để em mở",
+        "cung cấp invoice phá limit",
+        "không đạt hoàn tiền 100%",
+        "chuyển khoản trước để bên em lên chiến dịch"
       ],
       "advice": "Tin này giống một thủ đoạn báo chí vừa cảnh báo. Đừng vội làm theo: không bấm link, không chuyển tiền, không đọc mã OTP; tự gọi số chính thức của nơi được nhắc tới để hỏi lại, và hỏi người thân trước khi quyết định."
     }
