@@ -1,5 +1,5 @@
 {
-  "data_version": 73,
+  "data_version": 75,
   "schema_version": "1.4",
   "categories": [
     {
@@ -710,7 +710,13 @@
         "chuyển thêm usdt để em mở",
         "cung cấp invoice phá limit",
         "không đạt hoàn tiền 100%",
-        "chuyển khoản trước để bên em lên chiến dịch"
+        "chuyển khoản trước để bên em lên chiến dịch",
+        "cọc trước em gửi xe",
+        "chuyển cọc em giữ xe",
+        "cọc xong em gửi cà vẹt",
+        "ủng hộ em đi học qua số tài khoản",
+        "quyên góp giúp em mình nhập học",
+        "nuôi em thành thủ khoa đây"
       ],
       "advice": "Tin này giống một thủ đoạn báo chí vừa cảnh báo. Đừng vội làm theo: không bấm link, không chuyển tiền, không đọc mã OTP; tự gọi số chính thức của nơi được nhắc tới để hỏi lại, và hỏi người thân trước khi quyết định."
     }
