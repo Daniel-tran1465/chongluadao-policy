@@ -1,5 +1,5 @@
 {
-  "data_version": 75,
+  "data_version": 77,
   "schema_version": "1.4",
   "categories": [
     {
@@ -716,7 +716,14 @@
         "cọc xong em gửi cà vẹt",
         "ủng hộ em đi học qua số tài khoản",
         "quyên góp giúp em mình nhập học",
-        "nuôi em thành thủ khoa đây"
+        "nuôi em thành thủ khoa đây",
+        "cô làm bùa yêu cho con",
+        "nhận làm bùa yêu",
+        "nộp thêm tiền giải hạn",
+        "chuyển khoản tiền lễ làm bùa",
+        "chuyển khoản trước để mình đổi tên vé",
+        "chuyển khoản trước để giữ vé tết",
+        "chuyển thêm phí đổi tên vé"
       ],
       "advice": "Tin này giống một thủ đoạn báo chí vừa cảnh báo. Đừng vội làm theo: không bấm link, không chuyển tiền, không đọc mã OTP; tự gọi số chính thức của nơi được nhắc tới để hỏi lại, và hỏi người thân trước khi quyết định."
     }
