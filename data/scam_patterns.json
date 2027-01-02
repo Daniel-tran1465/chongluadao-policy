@@ -1,5 +1,5 @@
 {
-  "data_version": 77,
+  "data_version": 80,
   "schema_version": "1.4",
   "categories": [
     {
@@ -112,7 +112,10 @@
         "phí kiểm định ngọc",
         "tặng suất du lịch miễn phí",
         "hội thảo sức khỏe tri ân",
-        "cuối chuyến đi công ty hoàn tiền"
+        "cuối chuyến đi công ty hoàn tiền",
+        "may mắn nhận quà trúng thưởng",
+        "mua thêm một liệu trình",
+        "để đủ điều kiện nhận quà"
       ],
       "advice": "Chương trình thật không thu phí để trao thưởng. Không bấm link lạ và không cung cấp thông tin cá nhân."
     },
@@ -723,7 +726,14 @@
         "chuyển khoản tiền lễ làm bùa",
         "chuyển khoản trước để mình đổi tên vé",
         "chuyển khoản trước để giữ vé tết",
-        "chuyển thêm phí đổi tên vé"
+        "chuyển thêm phí đổi tên vé",
+        "nhận làm luật cho xe",
+        "bao luật trọn tuyến",
+        "đóng phí bảo kê tháng",
+        "lo cho khỏi bị xử phạt",
+        "nguồn từ kho ngân hàng",
+        "tiền lẻ thì chuyển đủ tiền trước",
+        "làm ở kho tiền ngân hàng"
       ],
       "advice": "Tin này giống một thủ đoạn báo chí vừa cảnh báo. Đừng vội làm theo: không bấm link, không chuyển tiền, không đọc mã OTP; tự gọi số chính thức của nơi được nhắc tới để hỏi lại, và hỏi người thân trước khi quyết định."
     }
